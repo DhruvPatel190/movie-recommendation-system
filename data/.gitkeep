@@ -1,0 +1,7 @@
+# This file ensures the data directory is tracked by git
+# Place your MovieLens dataset files here:
+# - movies.csv
+# - ratings.csv
+# - tags.csv
+# - genome-tags.csv
+# - genome-scores.csv
